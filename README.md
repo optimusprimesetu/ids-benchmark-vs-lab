@@ -11,6 +11,7 @@ another network? Module project, Automating Security Practice, SETU Carlow.
 | `detect.py` | classify the lab flows, write alert logs and score the models |
 | `threshold_ips.py` | threshold and rate-limit rules from the module lectures, on the same flows |
 | `ablation.py` | retrain without any size measurement, to test one explanation |
+| `explain.py` | show the questions and votes behind one decision |
 | `baseline.py` | first single-day Decision Tree experiment |
 | `results/` | metrics, figures, alert logs and the recorded lab flows |
 
