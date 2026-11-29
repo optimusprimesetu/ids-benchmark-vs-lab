@@ -56,7 +56,7 @@ record() {  # record NAME COMMAND
 record normal "sleep 180"
 record portscan "nmap -sS -p 1-5000 victim; nmap -sV -p 22,80 victim"
 record dos "timeout 120 slowloris -s 300 victim"
-# 200 wrong guesses, then the real password.
+# 90 wrong guesses, then the real password.
 docker exec attacker sh -c "(seq -f 'wrong%g' 90; echo $PASSWORD) > /words.txt"
 record bruteforce "timeout 360 hydra -l labuser -P /words.txt -t 4 ssh://victim"
 

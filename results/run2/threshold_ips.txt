@@ -1,0 +1,9 @@
+normal      attacker blocked: None, normal client blocked: ssh_login
+    10:09:15 [ssh_login] iptables -A INPUT -s 172.20.0.3 -j DROP
+portscan    attacker blocked: flood, normal client blocked: None
+    10:11:57 [flood] iptables -A INPUT -s 172.20.0.4 -j DROP
+dos         attacker blocked: flood, normal client blocked: None
+    10:12:12 [flood] iptables -A INPUT -s 172.20.0.4 -j DROP
+bruteforce  attacker blocked: ssh_login, normal client blocked: ssh_login
+    10:14:44 [ssh_login] iptables -A INPUT -s 172.20.0.3 -j DROP
+    10:15:10 [ssh_login] iptables -A INPUT -s 172.20.0.4 -j DROP

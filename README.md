@@ -24,6 +24,7 @@ python train.py data
 python same_attacks.py data
 python detect.py results/lab          # uses the recorded flows, no Docker needed
 python threshold_ips.py results/lab   # prints block commands, never runs them
+# results/run2 holds a second independent lab run (same script, same models)
 ```
 
 To record new lab traffic (needs Docker, takes about 10 minutes): `lab/run_lab.sh lab_output`, then
