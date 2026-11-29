@@ -10,6 +10,7 @@ another network? Module project, Automating Security Practice, SETU Carlow.
 | `lab/run_lab.sh` | isolated Docker lab: record normal traffic, nmap, slowloris and Hydra, extract flows |
 | `detect.py` | classify the lab flows, write alert logs and score the models |
 | `threshold_ips.py` | threshold and rate-limit rules from the module lectures, on the same flows |
+| `ablation.py` | retrain without any size measurement, to test one explanation |
 | `baseline.py` | first single-day Decision Tree experiment |
 | `results/` | metrics, figures, alert logs and the recorded lab flows |
 
@@ -24,6 +25,7 @@ python train.py data
 python same_attacks.py data
 python detect.py results/lab          # uses the recorded flows, no Docker needed
 python threshold_ips.py results/lab   # prints block commands, never runs them
+python ablation.py <data folder> results/lab results/run2
 # results/run2 holds a second independent lab run (same script, same models)
 ```
 
