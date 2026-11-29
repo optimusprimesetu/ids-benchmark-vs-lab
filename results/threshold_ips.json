@@ -1,0 +1,18 @@
+{
+  "normal": {
+    "attacker": null,
+    "client": "ssh_login"
+  },
+  "portscan": {
+    "attacker": "flood",
+    "client": null
+  },
+  "dos": {
+    "attacker": "flood",
+    "client": null
+  },
+  "bruteforce": {
+    "attacker": "ssh_login",
+    "client": "ssh_login"
+  }
+}

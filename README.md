@@ -9,6 +9,7 @@ another network? Module project, Automating Security Practice, SETU Carlow.
 | `same_attacks.py` | benchmark recall per original attack tool |
 | `lab/run_lab.sh` | isolated Docker lab: record normal traffic, nmap, slowloris and Hydra, extract flows |
 | `detect.py` | classify the lab flows, write alert logs and score the models |
+| `threshold_ips.py` | threshold and rate-limit rules from the module lectures, on the same flows |
 | `baseline.py` | first single-day Decision Tree experiment |
 | `results/` | metrics, figures, alert logs and the recorded lab flows |
 
@@ -22,6 +23,7 @@ pip install -r requirements.txt
 python train.py data
 python same_attacks.py data
 python detect.py results/lab          # uses the recorded flows, no Docker needed
+python threshold_ips.py results/lab   # prints block commands, never runs them
 ```
 
 To record new lab traffic (needs Docker, takes about 10 minutes): `lab/run_lab.sh lab_output`, then
