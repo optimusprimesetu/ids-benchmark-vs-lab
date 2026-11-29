@@ -1,0 +1,69 @@
+
+DecisionTree: 3 alerts
+            precision  recall     f1  false_positive_rate   support
+BENIGN         0.0777  0.9947 0.1442               1.0000  566.0000
+PortScan       0.0000  0.0000 0.0000               0.0000 5015.0000
+DoS            0.0000  0.0000 0.0000               0.0000 1645.0000
+BruteForce     0.0000  0.0000 0.0000               0.0004   21.0000
+            BENIGN  PortScan  DoS  BruteForce
+BENIGN         563         0    0           3
+PortScan      5015         0    0           0
+DoS           1645         0    0           0
+BruteForce      21         0    0           0
+
+NaiveBayes: 6,924 alerts
+            precision  recall     f1  false_positive_rate   support
+BENIGN         0.9938  0.5671 0.7222               0.0003  566.0000
+PortScan       0.0078  0.0012 0.0021               0.3405 5015.0000
+DoS            0.9981  0.6365 0.7773               0.0004 1645.0000
+BruteForce     0.0041  1.0000 0.0082               0.7041   21.0000
+            BENIGN  PortScan   DoS  BruteForce
+BENIGN         321       162     2          81
+PortScan         2         6     0        5007
+DoS              0       598  1047           0
+BruteForce       0         0     0          21
+
+RandomForest: 149 alerts
+            precision  recall     f1  false_positive_rate   support
+BENIGN         0.0797  1.0000 0.1477               0.9777  566.0000
+PortScan       0.0000  0.0000 0.0000               0.0000 5015.0000
+DoS            1.0000  0.0906 0.1661               0.0000 1645.0000
+BruteForce     0.0000  0.0000 0.0000               0.0000   21.0000
+            BENIGN  PortScan  DoS  BruteForce
+BENIGN         566         0    0           0
+PortScan      5015         0    0           0
+DoS           1496         0  149           0
+BruteForce      21         0    0           0
+
+Bwd Packet Length Std  benchmark: {'BENIGN': 0.0, 'PortScan': 0.0, 'DoS': 2120.732252, 'BruteForce': 14.54975045}
+Bwd Packet Length Std  lab:       {'BENIGN': 351.1749366885287, 'PortScan': 0.0, 'DoS': 174.33333333333334, 'BruteForce': 256.70855760917584}
+
+Packet Length Std  benchmark: {'BENIGN': 34.50652112, 'PortScan': 2.0, 'DoS': 1620.91872, 'BruteForce': 12.68292816}
+Packet Length Std  lab:       {'BENIGN': 522.1759892375976, 'PortScan': 0.0, 'DoS': 121.21434786631066, 'BruteForce': 235.15020897869945}
+
+Packet Length Variance  benchmark: {'BENIGN': 1190.7, 'PortScan': 4.0, 'DoS': 2627377.495, 'BruteForce': 160.8566667}
+Packet Length Variance  lab:       {'BENIGN': 272667.7637362637, 'PortScan': 0.0, 'DoS': 14692.918128654972, 'BruteForce': 55295.62078272603}
+
+Bwd Packet Length Mean  benchmark: {'BENIGN': 97.0, 'PortScan': 2.0, 'DoS': 1932.5, 'BruteForce': 12.53333333}
+Bwd Packet Length Mean  lab:       {'BENIGN': 1355.1666666666667, 'PortScan': 0.0, 'DoS': 58.11111111111112, 'BruteForce': 96.95454545454544}
+
+Bwd Packet Length Max  benchmark: {'BENIGN': 104.0, 'PortScan': 2.0, 'DoS': 5792.0, 'BruteForce': 34.0}
+Bwd Packet Length Max  lab:       {'BENIGN': 1448.0, 'PortScan': 0.0, 'DoS': 523.0, 'BruteForce': 1136.0}
+
+Avg Bwd Segment Size  benchmark: {'BENIGN': 97.0, 'PortScan': 2.0, 'DoS': 1932.5, 'BruteForce': 12.53333333}
+Avg Bwd Segment Size  lab:       {'BENIGN': 1355.1666666666667, 'PortScan': 0.0, 'DoS': 58.11111111111112, 'BruteForce': 96.95454545454544}
+
+Average Packet Size  benchmark: {'BENIGN': 84.25, 'PortScan': 3.0, 'DoS': 916.3076923, 'BruteForce': 12.33333333}
+Average Packet Size  lab:       {'BENIGN': 822.1212121212121, 'PortScan': 0.0, 'DoS': 41.333333333333336, 'BruteForce': 98.42105263157896}
+
+Fwd IAT Max  benchmark: {'BENIGN': 48.0, 'PortScan': 658.5, 'DoS': 85400000.0, 'BruteForce': 2601335.5}
+Fwd IAT Max  lab:       {'BENIGN': 540.5, 'PortScan': 0.0, 'DoS': 14736659.0, 'BruteForce': 4151788.0}
+
+Max Packet Length  benchmark: {'BENIGN': 108.0, 'PortScan': 6.0, 'DoS': 5792.0, 'BruteForce': 34.0}
+Max Packet Length  lab:       {'BENIGN': 1448.0, 'PortScan': 0.0, 'DoS': 523.0, 'BruteForce': 1136.0}
+
+Fwd IAT Std  benchmark: {'BENIGN': 0.0, 'PortScan': 0.0, 'DoS': 35100000.0, 'BruteForce': 964350.59245}
+Fwd IAT Std  lab:       {'BENIGN': 111.12674255481767, 'PortScan': 0.0, 'DoS': 5778262.175353545, 'BruteForce': 1676782.3772996794}
+
+Lab flows by true class: {'PortScan': 5015, 'DoS': 1645, 'BENIGN': 566, 'BruteForce': 21}
+Skipped flows: 0

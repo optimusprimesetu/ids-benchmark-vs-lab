@@ -1,0 +1,36 @@
+Read  286,467 rows from Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv
+Read  445,909 rows from Tuesday-WorkingHours.pcap_ISCX.csv
+Read  692,703 rows from Wednesday-workingHours.pcap_ISCX.csv
+{
+  "rows_outside_four_classes": 11,
+  "rows_with_missing_or_infinite_values": 1932,
+  "duplicate_rows": 350206,
+  "rows_kept": 1072930,
+  "class_counts": {
+    "BENIGN": 868079,
+    "DoS": 193745,
+    "BruteForce": 9150,
+    "PortScan": 1956
+  }
+}
+
+DecisionTree {'max_depth': None}
+            precision  recall     f1  false_positive_rate     support
+BENIGN         0.9995  0.9996 0.9996               0.0020 173616.0000
+PortScan       0.9846  0.9795 0.9821               0.0000    391.0000
+DoS            0.9983  0.9981 0.9982               0.0004  38749.0000
+BruteForce     0.9973  0.9978 0.9975               0.0000   1830.0000
+
+NaiveBayes {'var_smoothing': 1e-09}
+            precision  recall     f1  false_positive_rate     support
+BENIGN         0.9911  0.0573 0.1083               0.0022 173616.0000
+PortScan       0.0049  0.6471 0.0096               0.2423    391.0000
+DoS            0.6231  0.8536 0.7204               0.1138  38749.0000
+BruteForce     0.0184  0.9962 0.0360               0.4583   1830.0000
+
+RandomForest {'max_depth': 20, 'n_estimators': 100}
+            precision  recall     f1  false_positive_rate     support
+BENIGN         0.9986  0.9996 0.9991               0.0059 173616.0000
+PortScan       1.0000  0.9770 0.9884               0.0000    391.0000
+DoS            0.9984  0.9951 0.9968               0.0004  38749.0000
+BruteForce     0.9989  0.9743 0.9864               0.0000   1830.0000

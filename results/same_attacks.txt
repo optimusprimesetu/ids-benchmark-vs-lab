@@ -1,0 +1,93 @@
+Read  286,467 rows from Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv
+Read  445,909 rows from Tuesday-WorkingHours.pcap_ISCX.csv
+Read  692,703 rows from Wednesday-workingHours.pcap_ISCX.csv
+DecisionTree {
+  "DoS GoldenEye": {
+    "recall": 0.9985422740524781,
+    "support": 2058
+  },
+  "DoS Hulk": {
+    "recall": 0.9988702528895455,
+    "support": 34521
+  },
+  "DoS Slowhttptest": {
+    "recall": 0.9749776586237712,
+    "support": 1119
+  },
+  "DoS slowloris": {
+    "recall": 0.9961941008563273,
+    "support": 1051
+  },
+  "FTP-Patator": {
+    "recall": 0.9975165562913907,
+    "support": 1208
+  },
+  "PortScan": {
+    "recall": 0.979539641943734,
+    "support": 391
+  },
+  "SSH-Patator": {
+    "recall": 0.9983922829581994,
+    "support": 622
+  }
+}
+NaiveBayes {
+  "DoS GoldenEye": {
+    "recall": 0.7954324586977648,
+    "support": 2058
+  },
+  "DoS Hulk": {
+    "recall": 0.8642275716230701,
+    "support": 34521
+  },
+  "DoS Slowhttptest": {
+    "recall": 0.8078641644325291,
+    "support": 1119
+  },
+  "DoS slowloris": {
+    "recall": 0.6660323501427212,
+    "support": 1051
+  },
+  "FTP-Patator": {
+    "recall": 0.9958609271523179,
+    "support": 1208
+  },
+  "PortScan": {
+    "recall": 0.6470588235294118,
+    "support": 391
+  },
+  "SSH-Patator": {
+    "recall": 0.9967845659163987,
+    "support": 622
+  }
+}
+RandomForest {
+  "DoS GoldenEye": {
+    "recall": 0.9975704567541303,
+    "support": 2058
+  },
+  "DoS Hulk": {
+    "recall": 0.9950175255641494,
+    "support": 34521
+  },
+  "DoS Slowhttptest": {
+    "recall": 0.9946380697050938,
+    "support": 1119
+  },
+  "DoS slowloris": {
+    "recall": 0.9952426260704091,
+    "support": 1051
+  },
+  "FTP-Patator": {
+    "recall": 0.9950331125827815,
+    "support": 1208
+  },
+  "PortScan": {
+    "recall": 0.9769820971867008,
+    "support": 391
+  },
+  "SSH-Patator": {
+    "recall": 0.9340836012861736,
+    "support": 622
+  }
+}

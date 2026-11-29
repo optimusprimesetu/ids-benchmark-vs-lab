@@ -1,0 +1,27 @@
+normal 80 38538
+  extractor dur/fwd/bwd/fwdB/bwdB: 1169 40 60 80.0 81310.0
+  tshark    dur/fwd/bwd/fwdB/bwdB: 1192 41 60 80 81310 frames 66 1514
+normal 80 41090
+  extractor dur/fwd/bwd/fwdB/bwdB: 865 7 6 79.0 2958.0
+  tshark    dur/fwd/bwd/fwdB/bwdB: 908 8 6 79 2958 frames 66 1514
+normal 80 38584
+  extractor dur/fwd/bwd/fwdB/bwdB: 2094 69 572 149.0 821741.0
+  tshark    dur/fwd/bwd/fwdB/bwdB: 2109 70 572 149 821741 frames 66 1514
+bruteforce 22 51628
+  extractor dur/fwd/bwd/fwdB/bwdB: 1289313 25 25 3397.0 8457.0
+  tshark    dur/fwd/bwd/fwdB/bwdB: 1289346 26 25 3397 8457 frames 66 1514
+bruteforce 22 46330
+  extractor dur/fwd/bwd/fwdB/bwdB: 285747 25 25 3397.0 8457.0
+  tshark    dur/fwd/bwd/fwdB/bwdB: 285784 26 25 3397 8457 frames 66 1514
+bruteforce 22 48994
+  extractor dur/fwd/bwd/fwdB/bwdB: 1283283 25 25 3397.0 8457.0
+  tshark    dur/fwd/bwd/fwdB/bwdB: 1283312 26 25 3397 8457 frames 66 1514
+dos 80 35672
+  extractor dur/fwd/bwd/fwdB/bwdB: 40927249 9 9 220.0 523.0
+  tshark    dur/fwd/bwd/fwdB/bwdB: 45049893 11 10 231 523 frames 54 589
+dos 80 45946
+  extractor dur/fwd/bwd/fwdB/bwdB: 9451354 2 1 11.0 0.0
+  tshark    dur/fwd/bwd/fwdB/bwdB: 30055272 9 8 211 523 frames 54 589
+portscan 1000 56421
+  extractor dur/fwd/bwd/fwdB/bwdB: 5 1 1 0.0 0.0
+  tshark    dur/fwd/bwd/fwdB/bwdB: 5 1 1 0 0 frames 54 58

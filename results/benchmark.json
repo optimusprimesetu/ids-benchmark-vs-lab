@@ -1,0 +1,391 @@
+{
+  "data": {
+    "rows_outside_four_classes": 11,
+    "rows_with_missing_or_infinite_values": 1932,
+    "duplicate_rows": 350206,
+    "rows_kept": 1072930,
+    "class_counts": {
+      "BENIGN": 868079,
+      "DoS": 193745,
+      "BruteForce": 9150,
+      "PortScan": 1956
+    }
+  },
+  "features": [
+    "Flow Duration",
+    "Total Fwd Packets",
+    "Total Backward Packets",
+    "Total Length of Fwd Packets",
+    "Total Length of Bwd Packets",
+    "Fwd Packet Length Max",
+    "Fwd Packet Length Min",
+    "Fwd Packet Length Mean",
+    "Fwd Packet Length Std",
+    "Bwd Packet Length Max",
+    "Bwd Packet Length Min",
+    "Bwd Packet Length Mean",
+    "Bwd Packet Length Std",
+    "Flow Bytes/s",
+    "Flow Packets/s",
+    "Flow IAT Mean",
+    "Flow IAT Std",
+    "Flow IAT Max",
+    "Flow IAT Min",
+    "Fwd IAT Total",
+    "Fwd IAT Mean",
+    "Fwd IAT Std",
+    "Fwd IAT Max",
+    "Fwd IAT Min",
+    "Bwd IAT Total",
+    "Bwd IAT Mean",
+    "Bwd IAT Std",
+    "Bwd IAT Max",
+    "Bwd IAT Min",
+    "Fwd PSH Flags",
+    "Bwd PSH Flags",
+    "Fwd URG Flags",
+    "Bwd URG Flags",
+    "Fwd Header Length",
+    "Bwd Header Length",
+    "Fwd Packets/s",
+    "Bwd Packets/s",
+    "Min Packet Length",
+    "Max Packet Length",
+    "Packet Length Mean",
+    "Packet Length Std",
+    "Packet Length Variance",
+    "FIN Flag Count",
+    "SYN Flag Count",
+    "RST Flag Count",
+    "PSH Flag Count",
+    "ACK Flag Count",
+    "URG Flag Count",
+    "CWE Flag Count",
+    "ECE Flag Count",
+    "Down/Up Ratio",
+    "Average Packet Size",
+    "Avg Fwd Segment Size",
+    "Avg Bwd Segment Size",
+    "Fwd Avg Bytes/Bulk",
+    "Fwd Avg Packets/Bulk",
+    "Fwd Avg Bulk Rate",
+    "Bwd Avg Bytes/Bulk",
+    "Bwd Avg Packets/Bulk",
+    "Bwd Avg Bulk Rate",
+    "Subflow Fwd Packets",
+    "Subflow Fwd Bytes",
+    "Subflow Bwd Packets",
+    "Subflow Bwd Bytes",
+    "Init_Win_bytes_forward",
+    "Init_Win_bytes_backward",
+    "act_data_pkt_fwd",
+    "min_seg_size_forward",
+    "Active Mean",
+    "Active Std",
+    "Active Max",
+    "Active Min",
+    "Idle Mean",
+    "Idle Std",
+    "Idle Max",
+    "Idle Min"
+  ],
+  "split": {
+    "train": 643758,
+    "validation": 214586,
+    "test": 214586
+  },
+  "models": {
+    "DecisionTree": {
+      "per_class": {
+        "BENIGN": {
+          "precision": 0.9995277177825774,
+          "recall": 0.9995795318403834,
+          "f1": 0.9995536241400065,
+          "false_positive_rate": 0.0020014644862094214,
+          "support": 173616
+        },
+        "PortScan": {
+          "precision": 0.9845758354755784,
+          "recall": 0.979539641943734,
+          "f1": 0.982051282051282,
+          "false_positive_rate": 2.8011858353369593e-05,
+          "support": 391
+        },
+        "DoS": {
+          "precision": 0.9982963785137193,
+          "recall": 0.9980902732973754,
+          "f1": 0.998193315266486,
+          "false_positive_rate": 0.0003753476230827414,
+          "support": 38749
+        },
+        "BruteForce": {
+          "precision": 0.9972692517749864,
+          "recall": 0.9978142076502732,
+          "f1": 0.9975416552854411,
+          "false_positive_rate": 2.3501099851473048e-05,
+          "support": 1830
+        }
+      },
+      "confusion_matrix": [
+        [
+          173543,
+          3,
+          65,
+          5
+        ],
+        [
+          7,
+          383,
+          1,
+          0
+        ],
+        [
+          71,
+          3,
+          38675,
+          0
+        ],
+        [
+          4,
+          0,
+          0,
+          1826
+        ]
+      ],
+      "accuracy": 0.9992590383342809,
+      "validation_macro_f1": 0.9893890282205011,
+      "chosen_settings": {
+        "max_depth": null
+      }
+    },
+    "NaiveBayes": {
+      "per_class": {
+        "BENIGN": {
+          "precision": 0.991133691970512,
+          "recall": 0.057304626301723345,
+          "f1": 0.1083450401298093,
+          "false_positive_rate": 0.002172321210641933,
+          "support": 173616
+        },
+        "PortScan": {
+          "precision": 0.004852041501256161,
+          "recall": 0.6470588235294118,
+          "f1": 0.009631857463737771,
+          "false_positive_rate": 0.24225588832605804,
+          "support": 391
+        },
+        "DoS": {
+          "precision": 0.6231160512434062,
+          "recall": 0.8535704147203799,
+          "f1": 0.7203606703764605,
+          "false_positive_rate": 0.11377013939045821,
+          "support": 38749
+        },
+        "BruteForce": {
+          "precision": 0.01835388874905613,
+          "recall": 0.9961748633879781,
+          "f1": 0.0360436953190648,
+          "false_positive_rate": 0.45828084754366505,
+          "support": 1830
+        }
+      },
+      "confusion_matrix": [
+        [
+          9949,
+          49593,
+          19987,
+          94087
+        ],
+        [
+          2,
+          253,
+          18,
+          118
+        ],
+        [
+          86,
+          2291,
+          33075,
+          3297
+        ],
+        [
+          1,
+          6,
+          0,
+          1823
+        ]
+      ],
+      "accuracy": 0.21017214543353246,
+      "validation_macro_f1": 0.21861054182607617,
+      "chosen_settings": {
+        "var_smoothing": 1e-09
+      }
+    },
+    "RandomForest": {
+      "per_class": {
+        "BENIGN": {
+          "precision": 0.99860180097241,
+          "recall": 0.9996313703806101,
+          "f1": 0.9991163204389039,
+          "false_positive_rate": 0.005931169148157188,
+          "support": 173616
+        },
+        "PortScan": {
+          "precision": 1.0,
+          "recall": 0.9769820971867008,
+          "f1": 0.9883570504527813,
+          "false_positive_rate": 0.0,
+          "support": 391
+        },
+        "DoS": {
+          "precision": 0.9983688898094449,
+          "recall": 0.9951482618906294,
+          "f1": 0.9967559743062825,
+          "false_positive_rate": 0.00035828636748807136,
+          "support": 38749
+        },
+        "BruteForce": {
+          "precision": 0.9988795518207283,
+          "recall": 0.9743169398907103,
+          "f1": 0.986445366528354,
+          "false_positive_rate": 9.40043994058922e-06,
+          "support": 1830
+        }
+      },
+      "confusion_matrix": [
+        [
+          173552,
+          0,
+          62,
+          2
+        ],
+        [
+          8,
+          382,
+          1,
+          0
+        ],
+        [
+          188,
+          0,
+          38561,
+          0
+        ],
+        [
+          47,
+          0,
+          0,
+          1783
+        ]
+      ],
+      "accuracy": 0.9985646780311856,
+      "validation_macro_f1": 0.9909969011478503,
+      "chosen_settings": {
+        "max_depth": 20,
+        "n_estimators": 100
+      }
+    }
+  },
+  "top_features": [
+    {
+      "feature": "Bwd Packet Length Std",
+      "importance": 0.11557956651543014,
+      "median": {
+        "BENIGN": 0.0,
+        "PortScan": 0.0,
+        "DoS": 2120.732252,
+        "BruteForce": 14.54975045
+      }
+    },
+    {
+      "feature": "Packet Length Std",
+      "importance": 0.10884161256120004,
+      "median": {
+        "BENIGN": 34.50652112,
+        "PortScan": 2.0,
+        "DoS": 1620.91872,
+        "BruteForce": 12.68292816
+      }
+    },
+    {
+      "feature": "Packet Length Variance",
+      "importance": 0.09535770047699085,
+      "median": {
+        "BENIGN": 1190.7,
+        "PortScan": 4.0,
+        "DoS": 2627377.495,
+        "BruteForce": 160.8566667
+      }
+    },
+    {
+      "feature": "Bwd Packet Length Mean",
+      "importance": 0.07624279001279238,
+      "median": {
+        "BENIGN": 97.0,
+        "PortScan": 2.0,
+        "DoS": 1932.5,
+        "BruteForce": 12.53333333
+      }
+    },
+    {
+      "feature": "Bwd Packet Length Max",
+      "importance": 0.0538585286703447,
+      "median": {
+        "BENIGN": 104.0,
+        "PortScan": 2.0,
+        "DoS": 5792.0,
+        "BruteForce": 34.0
+      }
+    },
+    {
+      "feature": "Avg Bwd Segment Size",
+      "importance": 0.04772880917042936,
+      "median": {
+        "BENIGN": 97.0,
+        "PortScan": 2.0,
+        "DoS": 1932.5,
+        "BruteForce": 12.53333333
+      }
+    },
+    {
+      "feature": "Average Packet Size",
+      "importance": 0.04277217309292034,
+      "median": {
+        "BENIGN": 84.25,
+        "PortScan": 3.0,
+        "DoS": 916.3076923,
+        "BruteForce": 12.33333333
+      }
+    },
+    {
+      "feature": "Fwd IAT Max",
+      "importance": 0.041844149675983336,
+      "median": {
+        "BENIGN": 48.0,
+        "PortScan": 658.5,
+        "DoS": 85400000.0,
+        "BruteForce": 2601335.5
+      }
+    },
+    {
+      "feature": "Max Packet Length",
+      "importance": 0.038701949819669165,
+      "median": {
+        "BENIGN": 108.0,
+        "PortScan": 6.0,
+        "DoS": 5792.0,
+        "BruteForce": 34.0
+      }
+    },
+    {
+      "feature": "Fwd IAT Std",
+      "importance": 0.03275784629609491,
+      "median": {
+        "BENIGN": 0.0,
+        "PortScan": 0.0,
+        "DoS": 35100000.0,
+        "BruteForce": 964350.59245
+      }
+    }
+  ]
+}

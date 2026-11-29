@@ -1,0 +1,5 @@
+capture,start_utc,end_utc,command
+normal,2026-11-29T09:26:45Z,2026-11-29T09:29:45Z,"sleep 180"
+portscan,2026-11-29T09:29:53Z,2026-11-29T09:30:00Z,"nmap -sS -p 1-5000 victim; nmap -sV -p 22,80 victim"
+dos,2026-11-29T09:30:08Z,2026-11-29T09:32:08Z,"timeout 120 slowloris -s 300 victim"
+bruteforce,2026-11-29T09:32:16Z,2026-11-29T09:35:34Z,"timeout 360 hydra -l labuser -P /words.txt -t 4 ssh://victim"
