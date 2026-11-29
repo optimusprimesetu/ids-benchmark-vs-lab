@@ -12,6 +12,7 @@ another network? Module project, Automating Security Practice, SETU Carlow.
 | `threshold_ips.py` | threshold and rate-limit rules from the module lectures, on the same flows |
 | `ablation.py` | retrain without any size measurement, to test one explanation |
 | `explain.py` | show the questions and votes behind one decision |
+| `diagnostics.py` | checks added after the results: leftover flow pieces, and the TCP flag difference |
 | `baseline.py` | first single-day Decision Tree experiment |
 | `results/` | metrics, figures, alert logs and the recorded lab flows |
 
@@ -27,6 +28,7 @@ python same_attacks.py data
 python detect.py results/lab          # uses the recorded flows, no Docker needed
 python threshold_ips.py results/lab   # prints block commands, never runs them
 python ablation.py <data folder> results/lab results/run2
+python diagnostics.py <data folder> results/lab results/run2
 # results/run2 holds a second independent lab run (same script, same models)
 ```
 

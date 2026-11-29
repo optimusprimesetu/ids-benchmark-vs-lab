@@ -1,0 +1,227 @@
+{
+  "benchmark_port_scan_rows_before_cleaning": 158930,
+  "benchmark_port_scan_flags": {
+    "FIN Flag Count": 0,
+    "SYN Flag Count": 0,
+    "RST Flag Count": 0,
+    "PSH Flag Count": 1,
+    "ACK Flag Count": 0
+  },
+  "benchmark_slowloris_median_reply_size": 0.0,
+  "runs": [
+    {
+      "host_address_flows": 1,
+      "dos": {
+        "all measurements": {
+          "DecisionTree": {
+            "connections": 898,
+            "connections_caught": 0,
+            "pieces": 747,
+            "pieces_caught": 0
+          },
+          "NaiveBayes": {
+            "connections": 898,
+            "connections_caught": 898,
+            "pieces": 747,
+            "pieces_caught": 149
+          },
+          "RandomForest": {
+            "connections": 898,
+            "connections_caught": 0,
+            "pieces": 747,
+            "pieces_caught": 149
+          }
+        },
+        "without sizes": {
+          "DecisionTree": {
+            "connections": 898,
+            "connections_caught": 303,
+            "pieces": 747,
+            "pieces_caught": 149
+          },
+          "RandomForest": {
+            "connections": 898,
+            "connections_caught": 0,
+            "pieces": 747,
+            "pieces_caught": 149
+          }
+        }
+      },
+      "port_scan_flags": {
+        "DecisionTree": {
+          "BENIGN": {
+            "flows": 566,
+            "called_port_scan_before": 0,
+            "called_port_scan_after": 1
+          },
+          "PortScan": {
+            "flows": 5015,
+            "called_port_scan_before": 0,
+            "called_port_scan_after": 5007
+          },
+          "DoS": {
+            "flows": 1645,
+            "called_port_scan_before": 0,
+            "called_port_scan_after": 0
+          },
+          "BruteForce": {
+            "flows": 21,
+            "called_port_scan_before": 0,
+            "called_port_scan_after": 0
+          }
+        },
+        "NaiveBayes": {
+          "BENIGN": {
+            "flows": 566,
+            "called_port_scan_before": 162,
+            "called_port_scan_after": 162
+          },
+          "PortScan": {
+            "flows": 5015,
+            "called_port_scan_before": 6,
+            "called_port_scan_after": 6
+          },
+          "DoS": {
+            "flows": 1645,
+            "called_port_scan_before": 598,
+            "called_port_scan_after": 598
+          },
+          "BruteForce": {
+            "flows": 21,
+            "called_port_scan_before": 0,
+            "called_port_scan_after": 0
+          }
+        },
+        "RandomForest": {
+          "BENIGN": {
+            "flows": 566,
+            "called_port_scan_before": 0,
+            "called_port_scan_after": 0
+          },
+          "PortScan": {
+            "flows": 5015,
+            "called_port_scan_before": 0,
+            "called_port_scan_after": 1
+          },
+          "DoS": {
+            "flows": 1645,
+            "called_port_scan_before": 0,
+            "called_port_scan_after": 0
+          },
+          "BruteForce": {
+            "flows": 21,
+            "called_port_scan_before": 0,
+            "called_port_scan_after": 0
+          }
+        }
+      }
+    },
+    {
+      "host_address_flows": 1,
+      "dos": {
+        "all measurements": {
+          "DecisionTree": {
+            "connections": 875,
+            "connections_caught": 0,
+            "pieces": 745,
+            "pieces_caught": 0
+          },
+          "NaiveBayes": {
+            "connections": 875,
+            "connections_caught": 875,
+            "pieces": 745,
+            "pieces_caught": 173
+          },
+          "RandomForest": {
+            "connections": 875,
+            "connections_caught": 0,
+            "pieces": 745,
+            "pieces_caught": 148
+          }
+        },
+        "without sizes": {
+          "DecisionTree": {
+            "connections": 875,
+            "connections_caught": 305,
+            "pieces": 745,
+            "pieces_caught": 148
+          },
+          "RandomForest": {
+            "connections": 875,
+            "connections_caught": 0,
+            "pieces": 745,
+            "pieces_caught": 127
+          }
+        }
+      },
+      "port_scan_flags": {
+        "DecisionTree": {
+          "BENIGN": {
+            "flows": 587,
+            "called_port_scan_before": 0,
+            "called_port_scan_after": 0
+          },
+          "PortScan": {
+            "flows": 5015,
+            "called_port_scan_before": 0,
+            "called_port_scan_after": 5007
+          },
+          "DoS": {
+            "flows": 1620,
+            "called_port_scan_before": 0,
+            "called_port_scan_after": 0
+          },
+          "BruteForce": {
+            "flows": 21,
+            "called_port_scan_before": 0,
+            "called_port_scan_after": 0
+          }
+        },
+        "NaiveBayes": {
+          "BENIGN": {
+            "flows": 587,
+            "called_port_scan_before": 166,
+            "called_port_scan_after": 166
+          },
+          "PortScan": {
+            "flows": 5015,
+            "called_port_scan_before": 5,
+            "called_port_scan_after": 5
+          },
+          "DoS": {
+            "flows": 1620,
+            "called_port_scan_before": 572,
+            "called_port_scan_after": 572
+          },
+          "BruteForce": {
+            "flows": 21,
+            "called_port_scan_before": 0,
+            "called_port_scan_after": 0
+          }
+        },
+        "RandomForest": {
+          "BENIGN": {
+            "flows": 587,
+            "called_port_scan_before": 0,
+            "called_port_scan_after": 0
+          },
+          "PortScan": {
+            "flows": 5015,
+            "called_port_scan_before": 0,
+            "called_port_scan_after": 1
+          },
+          "DoS": {
+            "flows": 1620,
+            "called_port_scan_before": 0,
+            "called_port_scan_after": 0
+          },
+          "BruteForce": {
+            "flows": 21,
+            "called_port_scan_before": 0,
+            "called_port_scan_after": 0
+          }
+        }
+      }
+    }
+  ]
+}
